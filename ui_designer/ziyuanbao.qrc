@@ -1,0 +1,7 @@
+<RCC>
+  <qresource prefix="newPrefix">
+    <file>image/视频_1740281925.png</file>
+    <file>image/四摄像头_1740281948.png</file>
+    <file>image/图片_1740281896.png</file>
+  </qresource>
+</RCC>
